@@ -1,0 +1,1 @@
+select c.Region, sum(o.Sales) as Total_sales from customers c join orders o on c.Customer_ID = o.Customer_ID group by c.Region;

@@ -1,0 +1,1 @@
+select month(Order_Date)as month, sum(Sales) as Monthly_sales from orders group by month order by month;
