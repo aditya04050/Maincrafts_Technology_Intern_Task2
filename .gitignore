@@ -1,0 +1,11 @@
+# Temporary Excel files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Power BI temp
+*.pbit.tmp
